@@ -85,8 +85,4 @@ Segments describe **style**, not quality or taste.
 
 
 
-## Deploy
 
-Push to GitHub, then create an app on [Streamlit Community Cloud](https://streamlit.io/cloud) pointing
-to `app.py`. If the saved model does not match the server's scikit-learn version, the app retrains
-itself on first start.
