@@ -1,0 +1,825 @@
+{
+  "dataset": {
+    "raw_rows": 6497,
+    "unique_rows": 5320,
+    "train_rows": 4256,
+    "test_rows": 1064
+  },
+  "selected": {
+    "config": "robust+pca+refine",
+    "k": 4,
+    "robust": true,
+    "pca_variance": 0.9,
+    "refine": true
+  },
+  "selection_table": [
+    {
+      "config": "baseline",
+      "k": 2,
+      "sil_train": 0.2643,
+      "sil_val": 0.271,
+      "gap": -0.0067,
+      "stability": 0.9814,
+      "min_share": 0.2657,
+      "variance_explained": 0.2058,
+      "status": "underfit"
+    },
+    {
+      "config": "baseline",
+      "k": 3,
+      "sil_train": 0.2088,
+      "sil_val": 0.2307,
+      "gap": -0.022,
+      "stability": 0.9377,
+      "min_share": 0.19,
+      "variance_explained": 0.3228,
+      "status": "ok"
+    },
+    {
+      "config": "baseline",
+      "k": 4,
+      "sil_train": 0.2118,
+      "sil_val": 0.2402,
+      "gap": -0.0284,
+      "stability": 0.9031,
+      "min_share": 0.0933,
+      "variance_explained": 0.3795,
+      "status": "ok"
+    },
+    {
+      "config": "baseline",
+      "k": 5,
+      "sil_train": 0.1743,
+      "sil_val": 0.1978,
+      "gap": -0.0236,
+      "stability": 0.7146,
+      "min_share": 0.0568,
+      "variance_explained": 0.4183,
+      "status": "overfit"
+    },
+    {
+      "config": "baseline",
+      "k": 6,
+      "sil_train": 0.1622,
+      "sil_val": 0.1874,
+      "gap": -0.0252,
+      "stability": 0.706,
+      "min_share": 0.0115,
+      "variance_explained": 0.4536,
+      "status": "overfit"
+    },
+    {
+      "config": "baseline",
+      "k": 7,
+      "sil_train": 0.1343,
+      "sil_val": 0.1612,
+      "gap": -0.0268,
+      "stability": 0.6553,
+      "min_share": 0.0115,
+      "variance_explained": 0.4781,
+      "status": "overfit"
+    },
+    {
+      "config": "baseline",
+      "k": 8,
+      "sil_train": 0.1257,
+      "sil_val": 0.1517,
+      "gap": -0.026,
+      "stability": 0.6293,
+      "min_share": 0.0115,
+      "variance_explained": 0.4982,
+      "status": "overfit"
+    },
+    {
+      "config": "baseline+refine",
+      "k": 2,
+      "sil_train": 0.2708,
+      "sil_val": 0.271,
+      "gap": -0.0001,
+      "stability": 0.9892,
+      "min_share": 0.2631,
+      "variance_explained": 0.2136,
+      "status": "underfit"
+    },
+    {
+      "config": "baseline+refine",
+      "k": 3,
+      "sil_train": 0.2308,
+      "sil_val": 0.2296,
+      "gap": 0.0012,
+      "stability": 0.9845,
+      "min_share": 0.2549,
+      "variance_explained": 0.3527,
+      "status": "ok"
+    },
+    {
+      "config": "baseline+refine",
+      "k": 4,
+      "sil_train": 0.2429,
+      "sil_val": 0.2421,
+      "gap": 0.0009,
+      "stability": 0.9865,
+      "min_share": 0.1103,
+      "variance_explained": 0.4234,
+      "status": "ok"
+    },
+    {
+      "config": "baseline+refine",
+      "k": 5,
+      "sil_train": 0.2051,
+      "sil_val": 0.2009,
+      "gap": 0.0043,
+      "stability": 0.7421,
+      "min_share": 0.0659,
+      "variance_explained": 0.4606,
+      "status": "overfit"
+    },
+    {
+      "config": "baseline+refine",
+      "k": 6,
+      "sil_train": 0.1833,
+      "sil_val": 0.1785,
+      "gap": 0.0048,
+      "stability": 0.8572,
+      "min_share": 0.0113,
+      "variance_explained": 0.4951,
+      "status": "overfit"
+    },
+    {
+      "config": "baseline+refine",
+      "k": 7,
+      "sil_train": 0.1704,
+      "sil_val": 0.1674,
+      "gap": 0.003,
+      "stability": 0.7066,
+      "min_share": 0.0111,
+      "variance_explained": 0.5166,
+      "status": "overfit"
+    },
+    {
+      "config": "baseline+refine",
+      "k": 8,
+      "sil_train": 0.1629,
+      "sil_val": 0.1606,
+      "gap": 0.0024,
+      "stability": 0.6776,
+      "min_share": 0.0105,
+      "variance_explained": 0.5353,
+      "status": "overfit"
+    },
+    {
+      "config": "robust",
+      "k": 2,
+      "sil_train": 0.2679,
+      "sil_val": 0.273,
+      "gap": -0.0051,
+      "stability": 0.9842,
+      "min_share": 0.2682,
+      "variance_explained": 0.2237,
+      "status": "underfit"
+    },
+    {
+      "config": "robust",
+      "k": 3,
+      "sil_train": 0.1992,
+      "sil_val": 0.2261,
+      "gap": -0.027,
+      "stability": 0.8619,
+      "min_share": 0.2534,
+      "variance_explained": 0.3409,
+      "status": "ok"
+    },
+    {
+      "config": "robust",
+      "k": 4,
+      "sil_train": 0.1996,
+      "sil_val": 0.2321,
+      "gap": -0.0325,
+      "stability": 0.8456,
+      "min_share": 0.1069,
+      "variance_explained": 0.3991,
+      "status": "overfit"
+    },
+    {
+      "config": "robust",
+      "k": 5,
+      "sil_train": 0.1527,
+      "sil_val": 0.1786,
+      "gap": -0.0259,
+      "stability": 0.6482,
+      "min_share": 0.1069,
+      "variance_explained": 0.4337,
+      "status": "overfit"
+    },
+    {
+      "config": "robust",
+      "k": 6,
+      "sil_train": 0.1558,
+      "sil_val": 0.1827,
+      "gap": -0.0269,
+      "stability": 0.6548,
+      "min_share": 0.02,
+      "variance_explained": 0.4622,
+      "status": "overfit"
+    },
+    {
+      "config": "robust",
+      "k": 7,
+      "sil_train": 0.1314,
+      "sil_val": 0.1683,
+      "gap": -0.0369,
+      "stability": 0.6568,
+      "min_share": 0.02,
+      "variance_explained": 0.4825,
+      "status": "overfit"
+    },
+    {
+      "config": "robust",
+      "k": 8,
+      "sil_train": 0.12,
+      "sil_val": 0.1534,
+      "gap": -0.0334,
+      "stability": 0.6155,
+      "min_share": 0.02,
+      "variance_explained": 0.5009,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+refine",
+      "k": 2,
+      "sil_train": 0.2738,
+      "sil_val": 0.2739,
+      "gap": -0.0001,
+      "stability": 0.996,
+      "min_share": 0.2679,
+      "variance_explained": 0.2328,
+      "status": "underfit"
+    },
+    {
+      "config": "robust+refine",
+      "k": 3,
+      "sil_train": 0.2281,
+      "sil_val": 0.2271,
+      "gap": 0.001,
+      "stability": 0.9768,
+      "min_share": 0.2568,
+      "variance_explained": 0.3729,
+      "status": "ok"
+    },
+    {
+      "config": "robust+refine",
+      "k": 4,
+      "sil_train": 0.2344,
+      "sil_val": 0.2334,
+      "gap": 0.001,
+      "stability": 0.9634,
+      "min_share": 0.1171,
+      "variance_explained": 0.4381,
+      "status": "ok"
+    },
+    {
+      "config": "robust+refine",
+      "k": 5,
+      "sil_train": 0.186,
+      "sil_val": 0.1816,
+      "gap": 0.0044,
+      "stability": 0.788,
+      "min_share": 0.1137,
+      "variance_explained": 0.4737,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+refine",
+      "k": 6,
+      "sil_train": 0.1925,
+      "sil_val": 0.1881,
+      "gap": 0.0044,
+      "stability": 0.7649,
+      "min_share": 0.0258,
+      "variance_explained": 0.5007,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+refine",
+      "k": 7,
+      "sil_train": 0.1784,
+      "sil_val": 0.1764,
+      "gap": 0.002,
+      "stability": 0.7248,
+      "min_share": 0.0255,
+      "variance_explained": 0.5255,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+refine",
+      "k": 8,
+      "sil_train": 0.1666,
+      "sil_val": 0.1636,
+      "gap": 0.0031,
+      "stability": 0.7314,
+      "min_share": 0.025,
+      "variance_explained": 0.5443,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+pca",
+      "k": 2,
+      "sil_train": 0.2916,
+      "sil_val": 0.2962,
+      "gap": -0.0047,
+      "stability": 0.9921,
+      "min_share": 0.2773,
+      "variance_explained": 0.2459,
+      "status": "underfit"
+    },
+    {
+      "config": "robust+pca",
+      "k": 3,
+      "sil_train": 0.2223,
+      "sil_val": 0.2519,
+      "gap": -0.0296,
+      "stability": 0.9412,
+      "min_share": 0.2207,
+      "variance_explained": 0.3748,
+      "status": "ok"
+    },
+    {
+      "config": "robust+pca",
+      "k": 4,
+      "sil_train": 0.2206,
+      "sil_val": 0.2566,
+      "gap": -0.0361,
+      "stability": 0.9147,
+      "min_share": 0.1107,
+      "variance_explained": 0.439,
+      "status": "ok"
+    },
+    {
+      "config": "robust+pca",
+      "k": 5,
+      "sil_train": 0.1691,
+      "sil_val": 0.2047,
+      "gap": -0.0357,
+      "stability": 0.6369,
+      "min_share": 0.1034,
+      "variance_explained": 0.4741,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+pca",
+      "k": 6,
+      "sil_train": 0.1582,
+      "sil_val": 0.1916,
+      "gap": -0.0333,
+      "stability": 0.6291,
+      "min_share": 0.0564,
+      "variance_explained": 0.504,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+pca",
+      "k": 7,
+      "sil_train": 0.1516,
+      "sil_val": 0.1879,
+      "gap": -0.0363,
+      "stability": 0.6271,
+      "min_share": 0.0381,
+      "variance_explained": 0.5302,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+pca",
+      "k": 8,
+      "sil_train": 0.1424,
+      "sil_val": 0.1766,
+      "gap": -0.0342,
+      "stability": 0.6204,
+      "min_share": 0.0351,
+      "variance_explained": 0.5505,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+pca+refine",
+      "k": 2,
+      "sil_train": 0.2962,
+      "sil_val": 0.2967,
+      "gap": -0.0005,
+      "stability": 0.9902,
+      "min_share": 0.2691,
+      "variance_explained": 0.2561,
+      "status": "underfit"
+    },
+    {
+      "config": "robust+pca+refine",
+      "k": 3,
+      "sil_train": 0.2544,
+      "sil_val": 0.2537,
+      "gap": 0.0008,
+      "stability": 0.9756,
+      "min_share": 0.2584,
+      "variance_explained": 0.4099,
+      "status": "ok"
+    },
+    {
+      "config": "robust+pca+refine",
+      "k": 4,
+      "sil_train": 0.2623,
+      "sil_val": 0.2613,
+      "gap": 0.001,
+      "stability": 0.9633,
+      "min_share": 0.1178,
+      "variance_explained": 0.4816,
+      "status": "ok"
+    },
+    {
+      "config": "robust+pca+refine",
+      "k": 5,
+      "sil_train": 0.2193,
+      "sil_val": 0.2157,
+      "gap": 0.0035,
+      "stability": 0.7425,
+      "min_share": 0.1042,
+      "variance_explained": 0.5177,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+pca+refine",
+      "k": 6,
+      "sil_train": 0.2108,
+      "sil_val": 0.2089,
+      "gap": 0.0019,
+      "stability": 0.7236,
+      "min_share": 0.0511,
+      "variance_explained": 0.5468,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+pca+refine",
+      "k": 7,
+      "sil_train": 0.2086,
+      "sil_val": 0.2071,
+      "gap": 0.0015,
+      "stability": 0.8589,
+      "min_share": 0.0338,
+      "variance_explained": 0.5751,
+      "status": "overfit"
+    },
+    {
+      "config": "robust+pca+refine",
+      "k": 8,
+      "sil_train": 0.1923,
+      "sil_val": 0.1866,
+      "gap": 0.0057,
+      "stability": 0.8338,
+      "min_share": 0.0307,
+      "variance_explained": 0.592,
+      "status": "overfit"
+    }
+  ],
+  "test": {
+    "k": 4,
+    "silhouette_train": 0.25946358194716596,
+    "silhouette_test": 0.25540537276771963,
+    "stability": 0.9769624363393975,
+    "variance_explained": 0.4814795164844221,
+    "train_assignment_agreement": 1.0,
+    "smallest_segment_share": 0.1174812030075188
+  },
+  "baseline_test": {
+    "k": 3,
+    "silhouette_train": 0.21240670048975613,
+    "silhouette_test": 0.22896132913147516,
+    "stability": 0.937707340147323,
+    "variance_explained": 0.32624922381625765,
+    "train_assignment_agreement": 0.9285714285714286,
+    "smallest_segment_share": 0.20676691729323307
+  },
+  "features": [
+    "fixed_acidity",
+    "volatile_acidity",
+    "citric_acid",
+    "pH",
+    "residual_sugar",
+    "alcohol",
+    "density",
+    "chlorides",
+    "free_sulfur_dioxide",
+    "total_sulfur_dioxide",
+    "sulphates"
+  ],
+  "feature_stats": {
+    "fixed_acidity": {
+      "min": 3.8,
+      "max": 15.9,
+      "p005": 4.9,
+      "p995": 12.640499999999975,
+      "median": 7.0,
+      "mean": 7.215178571428571,
+      "std": 1.3196706812560997
+    },
+    "volatile_acidity": {
+      "min": 0.08,
+      "max": 1.58,
+      "p005": 0.12,
+      "p995": 0.98,
+      "median": 0.3,
+      "mean": 0.3441296992481203,
+      "std": 0.168248260213208
+    },
+    "citric_acid": {
+      "min": 0.0,
+      "max": 1.66,
+      "p005": 0.0,
+      "p995": 0.7440499999999974,
+      "median": 0.31,
+      "mean": 0.31849436090225564,
+      "std": 0.1471573342924657
+    },
+    "pH": {
+      "min": 2.72,
+      "max": 4.01,
+      "p005": 2.86,
+      "p995": 3.71,
+      "median": 3.21,
+      "mean": 3.2246635338345864,
+      "std": 0.1603792024362451
+    },
+    "residual_sugar": {
+      "min": 0.6,
+      "max": 65.8,
+      "p005": 0.8,
+      "p995": 19.320249999999987,
+      "median": 2.7,
+      "mean": 5.0484774436090225,
+      "std": 4.500180119377681
+    },
+    "alcohol": {
+      "min": 8.0,
+      "max": 14.9,
+      "p005": 8.6,
+      "p995": 13.6,
+      "median": 10.4,
+      "mean": 10.549241228070175,
+      "std": 1.185932928254225
+    },
+    "density": {
+      "min": 0.98711,
+      "max": 1.03898,
+      "p005": 0.9885838,
+      "p995": 1.0011324,
+      "median": 0.99465,
+      "mean": 0.9945352988721804,
+      "std": 0.0029655050633962832
+    },
+    "chlorides": {
+      "min": 0.009,
+      "max": 0.611,
+      "p005": 0.018,
+      "p995": 0.26461999999999897,
+      "median": 0.047,
+      "mean": 0.056689849624060144,
+      "std": 0.036863314781293476
+    },
+    "free_sulfur_dioxide": {
+      "min": 1.0,
+      "max": 289.0,
+      "p005": 3.0,
+      "p995": 83.80999999999949,
+      "median": 28.0,
+      "mean": 30.036654135338345,
+      "std": 17.805044757279468
+    },
+    "total_sulfur_dioxide": {
+      "min": 6.0,
+      "max": 440.0,
+      "p005": 9.0,
+      "p995": 247.40499999999975,
+      "median": 116.0,
+      "mean": 114.10902255639098,
+      "std": 56.774223208496984
+    },
+    "sulphates": {
+      "min": 0.22,
+      "max": 2.0,
+      "p005": 0.28,
+      "p995": 1.14,
+      "median": 0.51,
+      "mean": 0.5333571428571429,
+      "std": 0.14974292781635964
+    }
+  },
+  "segments": [
+    {
+      "id": 0,
+      "style": "White-style",
+      "traits": [
+        "low density",
+        "higher alcohol",
+        "low salt"
+      ],
+      "z": {
+        "fixed_acidity": -0.3519871560877995,
+        "volatile_acidity": -0.44724841782856906,
+        "citric_acid": 0.040011006411122846,
+        "pH": -0.08607156466104689,
+        "residual_sugar": -0.4613461622866297,
+        "alcohol": 0.6309270269597347,
+        "density": -0.9198240638340316,
+        "chlorides": -0.4615045935436416,
+        "free_sulfur_dioxide": -0.039304275588730175,
+        "total_sulfur_dioxide": 0.04703361664483527,
+        "sulphates": -0.29420716233350575
+      },
+      "size": 2234,
+      "share": 0.4199248120300752,
+      "red_share": 0.012085944494180842,
+      "avg_quality": 6.102059086839749,
+      "median": {
+        "fixed_acidity": 6.7,
+        "volatile_acidity": 0.26,
+        "citric_acid": 0.32,
+        "pH": 3.21,
+        "residual_sugar": 1.9,
+        "alcohol": 11.3,
+        "density": 0.99184,
+        "chlorides": 0.038,
+        "free_sulfur_dioxide": 28.0,
+        "total_sulfur_dioxide": 114.5,
+        "sulphates": 0.47
+      },
+      "example": {
+        "fixed_acidity": 6.9,
+        "volatile_acidity": 0.32,
+        "citric_acid": 0.3,
+        "pH": 3.24,
+        "residual_sugar": 1.8,
+        "alcohol": 11.0,
+        "density": 0.99269,
+        "chlorides": 0.036,
+        "free_sulfur_dioxide": 28.0,
+        "total_sulfur_dioxide": 117.0,
+        "sulphates": 0.48
+      }
+    },
+    {
+      "id": 1,
+      "style": "White-style",
+      "traits": [
+        "sweet",
+        "high total SO\u2082",
+        "high free SO\u2082"
+      ],
+      "z": {
+        "fixed_acidity": -0.20487610504587644,
+        "volatile_acidity": -0.36022346916747,
+        "citric_acid": 0.22223444011656998,
+        "pH": -0.29982010775416695,
+        "residual_sugar": 1.1222358236030232,
+        "alcohol": -0.7225283996123949,
+        "density": 0.6509851146257036,
+        "chlorides": -0.13177165619993417,
+        "free_sulfur_dioxide": 0.765468085944413,
+        "total_sulfur_dioxide": 0.9244775260310338,
+        "sulphates": -0.2835138531968534
+      },
+      "size": 1628,
+      "share": 0.30601503759398496,
+      "red_share": 0.006142506142506142,
+      "avg_quality": 5.593366093366093,
+      "median": {
+        "fixed_acidity": 6.8,
+        "volatile_acidity": 0.27,
+        "citric_acid": 0.32,
+        "pH": 3.16,
+        "residual_sugar": 9.8,
+        "alcohol": 9.5,
+        "density": 0.9962,
+        "chlorides": 0.047,
+        "free_sulfur_dioxide": 44.0,
+        "total_sulfur_dioxide": 166.0,
+        "sulphates": 0.48
+      },
+      "example": {
+        "fixed_acidity": 6.5,
+        "volatile_acidity": 0.25,
+        "citric_acid": 0.32,
+        "pH": 3.18,
+        "residual_sugar": 9.9,
+        "alcohol": 9.6,
+        "density": 0.99636,
+        "chlorides": 0.045,
+        "free_sulfur_dioxide": 41.0,
+        "total_sulfur_dioxide": 128.0,
+        "sulphates": 0.52
+      }
+    },
+    {
+      "id": 2,
+      "style": "Red-style",
+      "traits": [
+        "high volatile acidity",
+        "little citric acid",
+        "low total SO\u2082"
+      ],
+      "z": {
+        "fixed_acidity": 0.012513808086225675,
+        "volatile_acidity": 1.5991343560993447,
+        "citric_acid": -1.2664643040616805,
+        "pH": 0.9249931985819659,
+        "residual_sugar": -0.5772295860534998,
+        "alcohol": -0.2697028337330478,
+        "density": 0.4948965735386116,
+        "chlorides": 0.6184019258436063,
+        "free_sulfur_dioxide": -0.7629002368711169,
+        "total_sulfur_dioxide": -1.0749242648253827,
+        "sulphates": 0.3798707158379604
+      },
+      "size": 833,
+      "share": 0.15657894736842104,
+      "red_share": 0.9087635054021609,
+      "avg_quality": 5.368547418967587,
+      "median": {
+        "fixed_acidity": 7.2,
+        "volatile_acidity": 0.6,
+        "citric_acid": 0.11,
+        "pH": 3.37,
+        "residual_sugar": 2.1,
+        "alcohol": 9.9,
+        "density": 0.9962,
+        "chlorides": 0.078,
+        "free_sulfur_dioxide": 15.0,
+        "total_sulfur_dioxide": 44.0,
+        "sulphates": 0.58
+      },
+      "example": {
+        "fixed_acidity": 7.5,
+        "volatile_acidity": 0.53,
+        "citric_acid": 0.06,
+        "pH": 3.38,
+        "residual_sugar": 2.6,
+        "alcohol": 10.7,
+        "density": 0.9965,
+        "chlorides": 0.086,
+        "free_sulfur_dioxide": 20.0,
+        "total_sulfur_dioxide": 44.0,
+        "sulphates": 0.59
+      }
+    },
+    {
+      "id": 3,
+      "style": "Red-style",
+      "traits": [
+        "high acidity",
+        "high sulphates",
+        "salty"
+      ],
+      "z": {
+        "fixed_acidity": 1.7751257657264115,
+        "volatile_acidity": 0.4056285673646578,
+        "citric_acid": 0.966052013521849,
+        "pH": -0.14420531766754627,
+        "residual_sugar": -0.5048325585517206,
+        "alcohol": -0.013683653055091845,
+        "density": 0.9325349539792597,
+        "chlorides": 1.1686347424676236,
+        "free_sulfur_dioxide": -0.8366086319018254,
+        "total_sulfur_dioxide": -1.1435369589816664,
+        "sulphates": 1.2838192757832156
+      },
+      "size": 625,
+      "share": 0.1174812030075188,
+      "red_share": 0.904,
+      "avg_quality": 5.7968,
+      "median": {
+        "fixed_acidity": 9.4,
+        "volatile_acidity": 0.39,
+        "citric_acid": 0.46,
+        "pH": 3.21,
+        "residual_sugar": 2.3,
+        "alcohol": 10.4,
+        "density": 0.99726,
+        "chlorides": 0.0819999999999999,
+        "free_sulfur_dioxide": 12.0,
+        "total_sulfur_dioxide": 38.0,
+        "sulphates": 0.69
+      },
+      "example": {
+        "fixed_acidity": 10.1,
+        "volatile_acidity": 0.43,
+        "citric_acid": 0.4,
+        "pH": 3.22,
+        "residual_sugar": 2.6,
+        "alcohol": 10.0,
+        "density": 0.99834,
+        "chlorides": 0.092,
+        "free_sulfur_dioxide": 13.0,
+        "total_sulfur_dioxide": 52.0,
+        "sulphates": 0.64
+      }
+    }
+  ],
+  "margin_cuts": [
+    0.4159568435338826,
+    0.7977138342020097
+  ]
+}
