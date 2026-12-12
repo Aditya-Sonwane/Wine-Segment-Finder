@@ -14,7 +14,7 @@ The segments come from **Ward hierarchical clustering** trained on **5,320 real 
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/wine-segment-finder.git
+git clone https://github.com/Aditya-Sonwane/Wine-Segment-Finder.git
 cd wine-segment-finder
 pip install -r requirements.txt
 streamlit run app.py
@@ -83,12 +83,7 @@ Segments describe **style**, not quality or taste.
 └── .streamlit/config.toml
 ```
 
-## Tests
 
-```bash
-pip install pytest
-pytest
-```
 
 ## Deploy
 
